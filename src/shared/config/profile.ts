@@ -66,7 +66,7 @@ export const profile: Profile = {
 			place: 'Freelance',
 			period: '2025 – 2026',
 			summary:
-				'About a year of work for clients from freelance marketplaces and people I know: landing pages built from Figma mockups, new features for existing sites in plain HTML and CSS, React and Next.js, fixes in legacy code and Safari layout bugs.',
+				'About a year of work that came through people I know in IT: landing pages built from Figma mockups, new features for existing sites in plain HTML and CSS, React and Next.js, fixes in legacy code and Safari layout bugs.',
 		},
 	],
 	skills: [
